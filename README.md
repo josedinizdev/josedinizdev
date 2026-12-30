@@ -12,7 +12,6 @@ São Paulo, Brasil. Programo desde os 12 anos e nunca parei: premiado na feira M
 ## O que eu faço
 
 - **ERP e sistemas fiscais** — reconstruí um sistema legado C# WinForms + Firebird inteiro com C#, ASP.NET, React, Electron e Capacitor: arquitetura, modelagem, design system e contato direto com cliente para melhorias e projetos.
-- **POSVM** — ERP/PDV brasileiro que estou construindo, inspirado nos módulos do SAP e no SAP Fiori, com reforma tributária (CBS/IBS) e SPED Fiscal no radar desde o desenho.
 - **LCD Software** — meu trabalho autônomo desde dez/2026: sites e landing pages (Astro, Next.js), APIs com Hono em Cloudflare (Workers, Pages, R2), apps desktop/mobile com Electron e Capacitor, SEO e marketing digital.
 - **Shared Mind** — segundo cérebro open source onde a pessoa e suas IAs compartilham a mesma memória em Markdown versionado no GitHub. Web, desktop e Android, tudo local no navegador, sem login e sem nuvem própria.
 
